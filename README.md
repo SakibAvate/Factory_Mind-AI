@@ -1,3 +1,5 @@
+<<<<<<< HEAD
+
 # FactoryMind AI — Sprint 1
 
 FactoryMind AI is a modular AI intelligence platform for monitoring data, detecting anomalies,
@@ -7,6 +9,7 @@ Computer vision is an optional adapter, not a requirement for the core platform.
 ## Stage 1: Repository and environment setup
 
 ### Prerequisites
+
 - Git
 - Python 3.12.x (recommended for dependency compatibility)
 - VS Code
@@ -40,10 +43,12 @@ python -m pip check
 ```
 
 Expected:
+
 - Python reports `3.12.x`.
 - `pip check` reports `No broken requirements found.`
 
 ### VS Code
+
 1. Open this folder in VS Code: `code .`
 2. Install/select the Python extension if needed.
 3. Press `Ctrl+Shift+P`.
@@ -52,6 +57,7 @@ Expected:
 6. Open a new terminal and confirm the environment is active.
 
 ### Environment file
+
 Copy `.env.example` to `.env` after the repository is created:
 
 ```powershell
@@ -61,6 +67,7 @@ Copy-Item .env.example .env
 Do not put real passwords or API keys in Git. The `.env` file is ignored by `.gitignore`.
 
 ## Stage 1 validation
+
 Run:
 
 ```powershell
@@ -69,4 +76,8 @@ python -m pip check
 git status --short
 ```
 
-Stop here and confirm these results before proceeding to Stage 2 (event schemas and synthetic data generator).
+# Stop here and confirm these results before proceeding to Stage 2 (event schemas and synthetic data generator).
+
+# Factory_Mind-AI
+
+> > > > > > > eb132d29d9b10a4bd031e6c388ff61e8166089e6

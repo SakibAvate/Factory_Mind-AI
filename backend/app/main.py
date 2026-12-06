@@ -190,6 +190,25 @@ def list_anomalies(
 
     return list(db.scalars(statement).all())
 
+
+@app.get(
+    "/api/v1/anomalies/{anomaly_id}",
+    response_model=AnomalyEventResponse,
+)
+def get_anomaly(
+    anomaly_id: int,
+    db: Session = Depends(get_db),
+):
+    """Retrieve one confirmed anomaly event for investigation."""
+    event = db.get(AnomalyEvent, anomaly_id)
+    if event is None:
+        raise HTTPException(
+            status_code=404,
+            detail="Anomaly event not found",
+        )
+    return event
+
+
 @app.get("/api/v1/machines/{entity_id}/health")
 def machine_health(
     entity_id: str,

@@ -1,29 +1,13 @@
-# Python
-__pycache__/
-*.py[cod]
-*.egg-info/
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
-
-# Environments
-.venv/
-venv/
-env/
-
-# Secrets / local configuration
 .env
 .env.*
 !.env.example
-
-# Data and generated artifacts
-data/generated/
-*.db
-*.sqlite3
-*.log
-
-# Editors / OS
-.vscode/
-.idea/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+frontend/node_modules/
+frontend/dist/
 .DS_Store
-Thumbs.db

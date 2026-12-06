@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 
 # FactoryMind AI — Sprint 1
 
@@ -76,7 +75,6 @@ python -m pip check
 git status --short
 ```
 
-# Stop here and confirm these results before proceeding to Stage 2 (event schemas and synthetic data generator).
 
 # Factory_Mind-AI
 
